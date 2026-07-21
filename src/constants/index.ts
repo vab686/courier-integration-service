@@ -1,0 +1,24 @@
+export const COURIER_PARTNERS = {
+    URBANEBOLT: "urbanebolt",
+    MOCK: "mock"
+} as const;
+
+export const SHIPMENT_STATUS = {
+    CREATED: "CREATED",
+    PICKED_UP: "PICKED_UP",
+    IN_TRANSIT: "IN_TRANSIT",
+    OUT_FOR_DELIVERY: "OUT_FOR_DELIVERY",
+    DELIVERED: "DELIVERED",
+    CANCELLED: "CANCELLED",
+    FAILED: "FAILED"
+} as const;
+
+export const HTTP_STATUS = {
+    OK: 200,
+    CREATED: 201,
+    BAD_REQUEST: 400,
+    UNAUTHORIZED: 401,
+    NOT_FOUND: 404,
+    INTERNAL_SERVER_ERROR: 500,
+    BAD_GATEWAY: 502
+};
